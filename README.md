@@ -6,7 +6,7 @@ For four years I worked with procedures, quality checks and escalations for 14 E
 
 **I am looking for a role in process automation, AI operations or knowledge management in Berlin, and I am available now.**
 
-[LinkedIn](https://www.linkedin.com/in/sralejandrodeutschland/) · [Portfolio](https://www.atramsystems.com)
+[LinkedIn](https://www.linkedin.com/in/sralejandrodeutschland/) · [Portfolio](https://asrtech-dev.github.io)
 
 ## Start here
 
