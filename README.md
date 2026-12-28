@@ -2,7 +2,7 @@
 
 **AI Agents & Automation Specialist in Berlin. I analyse how work is done, set target metrics, and design and build AI workflows and apps to reach them.**
 
-For a law firm, I automated the preparation of a retainer agreement: 13 seconds instead of 20 to 30 minutes. Before that, I worked for four years with procedures, quality checks and escalations for 14 European markets.
+My most ambitious project is [Nexus Command](https://github.com/ASRtech-dev/nexus-command): an open-source app that maps how a team works, finds what slows it down and turns the better version into an n8n draft. Before that, I worked for four years with procedures, quality checks and escalations for 14 European markets.
 
 I build with n8n, Python and SQL. I use AI coding assistants to write code, and tests to check what they write.
 
@@ -37,7 +37,7 @@ Employee onboarding and trade fair leads, two course projects you can import int
 
 [![Trade fair leads: an n8n workflow with 17 steps, and the email that the sales rep gets](https://raw.githubusercontent.com/ASRtech-dev/n8n-workflows/main/trade-fair-leads/trade-fair-leads.png)](https://asrtech-dev.github.io/workflows/)
 
-The companies, people and figures in these four projects are invented.
+The companies, people and figures in these four projects are invented. I have also automated the retainer agreement of a real law firm: preparing it took 13 seconds instead of 20 to 30 minutes, and legal review is a separate step.
 
 ## How I work
 
