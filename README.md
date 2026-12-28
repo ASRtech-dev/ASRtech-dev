@@ -1,10 +1,12 @@
 # Hi, I'm Alejandro
 
-**Process analyst in Berlin. I find out how work is really done, make it simpler, and automate the parts nobody should do by hand.**
+**AI Agents & Automation Specialist in Berlin. I analyse how work is done, set target metrics, and design and build AI workflows and apps to reach them.**
 
-For four years I worked with procedures, quality checks and escalations for 14 European markets. Now I also build the automation, with n8n, Python and SQL. I use AI coding assistants to build, and tests to check what they write.
+For a law firm, I automated the preparation of a retainer agreement: 13 seconds instead of 20 to 30 minutes. Before that, I worked for four years with procedures, quality checks and escalations for 14 European markets.
 
-**I am looking for a role in process automation, AI operations or knowledge management in Berlin, and I am available now.**
+I build with n8n, Python and SQL. I use AI coding assistants to write code, and tests to check what they write.
+
+**I am looking for a role in AI automation, AI agents or AI operations in Berlin, and I am available now.**
 
 [LinkedIn](https://www.linkedin.com/in/sralejandrodeutschland/) · [Portfolio](https://asrtech-dev.github.io)
 
@@ -28,7 +30,14 @@ A workspace to map a process, find what slows it down, design a better version a
 
 Checks insurance claims before the money leaves. Personal data is masked, fixed rules check the amounts, and a person approves everything risky.
 
-The companies, people and figures in these projects are invented.
+### [n8n workflows](https://github.com/ASRtech-dev/n8n-workflows)
+
+Employee onboarding and trade fair leads, two course projects you can import into your own n8n. In both, a person confirms the important steps.
+**[▶ See them step by step](https://asrtech-dev.github.io/workflows/)**
+
+[![Trade fair leads: an n8n workflow with 17 steps, and the email that the sales rep gets](https://raw.githubusercontent.com/ASRtech-dev/n8n-workflows/main/trade-fair-leads/trade-fair-leads.png)](https://asrtech-dev.github.io/workflows/)
+
+The companies, people and figures in these four projects are invented.
 
 ## How I work
 
