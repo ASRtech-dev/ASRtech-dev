@@ -1,6 +1,6 @@
 # Hi, I'm Alejandro
 
-**AI Agents & Automation Specialist in Berlin. I analyse how work is done, set target metrics, and design and build AI workflows and apps to reach them.**
+**AI Agents & Automation Specialist and Business Analyst in Berlin. I analyse how work is done, set target metrics, and design and build AI workflows and apps to reach them.**
 
 My most ambitious project is [Nexus Command](https://github.com/ASRtech-dev/nexus-command): an open-source app that maps how a team works, finds what slows it down and turns the better version into an n8n draft. Before that, I worked for four years with procedures, quality checks and escalations for 14 European markets.
 
